@@ -8,5 +8,6 @@
 
 - 의사소통 많이 하기~
 
+# 커밋은 한글로하기
 <img width="402" alt="스크린샷 2020-03-21 오전 9 35 45" src="https://user-images.githubusercontent.com/48466830/77390976-df027600-6dda-11ea-8bae-91a98349efe1.png">
 
